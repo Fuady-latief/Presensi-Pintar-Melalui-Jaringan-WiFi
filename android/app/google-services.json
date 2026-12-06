@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "923491274513",
+    "project_id": "presensi-pintar-wmc",
+    "storage_bucket": "presensi-pintar-wmc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:923491274513:android:6cc91e4e6bc467ce0c86b0",
+        "android_client_info": {
+          "package_name": "com.example.presensi_pintar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9uzFd-_XJMXJqdeY3Kw6nlF4eDTSNu5E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
